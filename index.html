@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevFlow | Kanban Board - Julio Demarchi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>DevFlow - Gestão de Tarefas</h1>
+        <p>Engenharia de Software | Portfolio Project</p>
+    </header>
+
+    <main class="kanban-container">
+        <section class="column" id="todo-column">
+            <h2>A Fazer</h2>
+            <div class="task-list" id="todo-list">
+                <article class="task-card" draggable="true" id="task-1" data-priority="high" data-deadline="2026-03-08">
+                    <h3>Refatorar API de Login</h3>
+                    <p>Melhorar a performance do endpoint e sanitização.</p>
+                    <time datetime="2026-03-08">Prazo: 08/03/2026</time>
+                </article>
+
+                <article class="task-card" draggable="true" id="task-2" data-priority="low" data-deadline="2026-03-20">
+                    <h3>Documentar Endpoints</h3>
+                    <p>Atualizar o Swagger com as novas rotas.</p>
+                    <time datetime="2026-03-20">Prazo: 20/03/2026</time>
+                </article>
+            </div>
+        </section>
+
+        <section class="column" id="doing-column">
+            <h2>Em Execução</h2>
+            <div class="task-list" id="doing-list"></div>
+        </section>
+
+        <section class="column" id="done-column">
+            <h2>Concluído</h2>
+            <div class="task-list" id="done-list"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
